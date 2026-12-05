@@ -126,6 +126,8 @@ alias ttclt="python3 $ALIAS_SCRIPT_DIR/../time_tracker/change_last_task_minutes.
 alias dwp="cd $ALIAS_SCRIPT_DIR/../../"
 alias ewp="cd ~/SelfExploration"
 
+alias ccu="$ALIAS_SCRIPT_DIR/../../claude/my-claude/copy_to_global.sh"
+
 # From other_tools folder
 if [ -f "$ALIAS_SCRIPT_DIR/../../other_tools/yet-another-dev-productivity-tools/run.sh" ]; then
     alias dpt="$ALIAS_SCRIPT_DIR/../../other_tools/yet-another-dev-productivity-tools/run.sh"
