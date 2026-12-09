@@ -3,11 +3,16 @@ alias drmdn='docker rm $(docker ps -aq -f status=exited -f status=created -f sta
 alias drmd='docker rmi $(docker images -f "dangling=true" -q)'
 alias dpsa="docker ps -a"
 alias dpsadn="docker ps -a --filter \"status=exited\" --filter \"status=created\" --filter \"status=dead\" --filter \"status=paused\""
+
 alias ll="ls -al"
 alias hm="cd ~"
 alias c="clear"
 alias rmf="rm -rf"
+
 alias cc="claude"
+alias ccc="claude -c"
+alias ccr="claude -r"
+
 alias ..="cd .."
 
 if [[ $OSTYPE == "darwin"* ]]; then

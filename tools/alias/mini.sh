@@ -34,6 +34,8 @@ alias dcupd="docker-compose up -d"
 alias dcdn="docker-compose down"
 
 alias cc="claude"
+alias ccc="claude -c"
+alias ccr="claude -r"
 
 alias ..="cd .."
 
