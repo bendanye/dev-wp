@@ -89,8 +89,10 @@ if [ -f "$ALIAS_SCRIPT_DIR/../gitlab.env" ]; then
     alias glint="$ALIAS_SCRIPT_DIR/../gitlab/ci_linter/ci_linter.sh"
     alias gpst="$ALIAS_SCRIPT_DIR/../gitlab/poll_pipeline_status.sh"
     alias gmst="$ALIAS_SCRIPT_DIR/../gitlab/get_mirror_status.sh"
+    alias gswm="git switch master"
 else
     alias gop="$ALIAS_SCRIPT_DIR/../git/open_project_in_browser.sh"
+    alias gswm="git switch main"
 fi
 
 # alias gl="$ALIAS_SCRIPT_DIR/../git/git_pull_and_check.sh"
